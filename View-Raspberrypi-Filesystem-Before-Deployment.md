@@ -31,7 +31,7 @@ The above output shows that sectors are of 512 bytes given by the line `Units: s
 
 1. Create a temporary directory and mount the file system.
 
-> You may need sudo permissions to mount
+	> You may need sudo permissions to mount
 
 	```bash
 	mkdir rpi_partition2
