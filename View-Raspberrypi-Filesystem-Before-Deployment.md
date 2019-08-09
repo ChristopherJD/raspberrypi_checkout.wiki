@@ -27,7 +27,7 @@ After building an image, it is useful to ensure that your programs and configura
 	rpi-basic-raspberrypi3.rpi-sdimg2      90112 1253375 1163264  568M 83 Linux
 	```
 
-The above output shows that sectors are of 512 bytes given by the line `Units: sectors of 1 * 512 = 512 bytes`. We are interested in mounting the Linux partition at 90112. We can calculate the following offset to mount to 512 * 90112 = 46137344.
+	The above output shows that sectors are of 512 bytes given by the line `Units: sectors of 1 * 512 = 512 bytes`. We are interested in mounting the Linux partition at 90112. We can calculate the following offset to mount to 512 * 90112 = 46137344.
 
 1. Create a temporary directory and mount the file system.
 
