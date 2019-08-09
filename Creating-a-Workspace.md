@@ -1,5 +1,7 @@
 You can easily create a "workspace" to patch and edit your code for the system. 
 
+> Please note that this workspace will be used when building the source code instead of the original source. If this is not desired, then please remove the layer from your bblayers.conf file in poky/build/conf.
+
 ## Checkout Source Code
 
 In Example, to edit the lsm9ds1 library run the following command.
