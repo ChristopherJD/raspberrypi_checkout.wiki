@@ -26,3 +26,13 @@ You can update the repository packages with the following command.
 cp lsm9ds1/Release/liblsm9ds1-v0.6.0-alpha-raspberrypi3.rpm repos/rpi-repo/.
 createrepo --update repos/rpi-repo/
 ```
+
+## Install Package
+
+You can install a package on the raspberrypi by running the following
+
+```bash
+dnf clean all
+dnf update
+dnf install lsm9ds1
+```
