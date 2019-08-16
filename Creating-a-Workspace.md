@@ -85,3 +85,9 @@ index 507b50c..9f2c03a 100644
 -- 
 2.20.1
 ```
+
+1. Add your patch to the appropriate recipe and layer.
+
+```bash
+devtool finish lsm9ds1 ~/Documents/poky/meta-user/
+```
