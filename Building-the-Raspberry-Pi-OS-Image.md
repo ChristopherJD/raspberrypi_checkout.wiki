@@ -9,11 +9,11 @@
 
 **Downlaod the SDK**
 
-You can download the pre-built SDK [here](https://mega.nz/#!YP4DjShJ!588wAkehnsjxvIR2CdM7gWTSWsFwzVhFdL5ZB3e0OUU).
+You can download the pre-built SDK [here](https://mega.nz/#!sWBSGILZ!kblHVvsRGVXX5L40IQOSyjV4uaMQgOCf5kPsEy2EkNE).
 
 **Download the Raspberry Pi SD Card Image**
 
-You can downlaod the pre-build image [here](https://mega.nz/#!dT5zXCZI!U9SByom1hd35hkGbRb1zY7k88gR4W27ogGxhx_gNBP4)
+You can downlaod the pre-build image [here](https://mega.nz/#!ZfZy1C4D!j740Z5DGhR1bp93Z1k2HShKwzVuNfJBgBlOq_83QFaw)
 
 ## Building Raspberry Pi Image
 
