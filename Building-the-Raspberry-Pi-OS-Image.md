@@ -93,3 +93,15 @@ SSTATE_DIR ?= "${TOPDIR}/sstate-cache"
     ```bash
     bitbake rpi-basic
     ```
+
+### Building Issues
+
+1. Issue when building on manjaro
+
+By default you may be missing chrpath cpio diffstat rpcgen.
+
+Install using 
+
+```bash
+pacman -S rpcsvc-proto chrpath cpio diffstat
+```
