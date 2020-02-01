@@ -15,6 +15,14 @@ You can download the pre-built SDK [here](https://mega.nz/#!sWBSGILZ!kblHVvsRGVX
 
 You can downlaod the pre-build image [here](https://mega.nz/#!ZfZy1C4D!j740Z5DGhR1bp93Z1k2HShKwzVuNfJBgBlOq_83QFaw)
 
+## Dependencies Installation
+
+Depency installation may differ depending on your distro, below is the requirements running Manjaro .
+
+```sh
+sudo pacman -Syu chrpath cpio diffstat rpcsvc-proto
+```
+
 ## Building Raspberry Pi Image
 
 ### Setup
